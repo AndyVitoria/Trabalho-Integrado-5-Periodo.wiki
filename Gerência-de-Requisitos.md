@@ -7,7 +7,13 @@ Essa escola conta com uma cantina e uma loja, que atualmente não possuem um con
 O cliente deseja um sistema que auxilie no controle do fluxo de caixa, tanto para a cantina quanto para a loja; controle de agendamento e pagamento de aulas de surfe assim como as  funcionais  e que ofereça estatísticas de negócio, gerando um melhor entendimento para tomadas de decisão futuras. 
 
 ## 2	Personas
+| Persona | Descrição |
+| --- | --- | 
+| Aluno | O aluno necessita de um sistema que seja capaz de marcar aulas e informa-lo da situação atual das ondas. |
 descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
+| Vendedor | O vendedor necessita de um sistema que o permita realizar vendas e atualizar o estoque.  | 
+| Professor | O professor necessita de um sistema que seja capaz de mostrar pra ele as aulas que ele deve dar. | 
+| Administrador | O administrador necessita de um sistema que o permita ver o fluxo de caixa da escola, cantina e loja.  | 
 
 ## 3	Minimundo 
  A Moulin surf school deseja uma sistema de informação para gerenciar a cantina da escola. O sistema deve permitir que o vendedor cadastre, visualize, altere e remova os produtos do banco de dados. Os produtos vendidos são divididos em categorias como: bebidas, lanches e gelados. Sobre os produtos deseja-se saber: preço de custo, preço de venda, fornecedor e categoria. Cada alimento tem seu próprio preço. A escola deseja registrar o fluxo de caixa da cantina. Sobre a venda deseja-se saber: vendedor, produtos, preço total, data e horário. O sistema deve apresentar relatório de venda de produtos com valor, descrição dos produtos, data e nome do vendedor.<br>
