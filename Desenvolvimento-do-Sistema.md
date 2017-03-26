@@ -20,17 +20,20 @@ inserir principais diagramas comportamentais da análise (principalmente, estado
 ### 2.1  Projeto Arquitetural 
 #### 2.1.1   Plataforma de Implementação e Tecnologias
 O sistema em questão trata-se de um Sistema de Informação e apresenta as seguintes características: <br>
-- Há apenas um computador desktop para a escola inteira, portanto o sistema deve estar disponível também em plataforma mobile;
-- O sistema envolve um grande fluxo de dados e a sua gerência deve ser feita usando um banco de dados;
+- Há apenas um computador desktop para a escola inteira, portanto o sistema deve ser responsivo para ser acessado pelo celular;<br>
+- O sistema envolve um grande fluxo de dados e a sua gerência e persistência deve ser feita usando um banco de dados;<br>
 - Está integrado com outros sistemas em um mesmo banco de dados; <br><br>
-Levando-se em consideração essas características, decidiu-se implementar o sistema para a Cantina da escola usando as linguagens de programação PHP e NodeJS e linguagens de desenvolvimento web (HTML5, JavaScript e CSS3), o banco de dados relacional PostgreSQL e o framework de desenvolvimento para múltiplas plataformas Ionic .
+Levando-se em consideração essas características, decidiu-se implementar o sistema para a cantina, a loja e gerenciamento de aulas usando as linguagens de programação Python e linguagens de desenvolvimento web HTML5 e CSS3, o banco de dados relacional PostgreSQL e o framework de desenvolvimento Django.
 
 #### 2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Facilidade de Operação | RNF02| Prover ao usuário a capacidade de entrar com comandos que permitam operar o sistema de modo mais eficiente. Para tal, as interfaces do sistema devem permitir, sempre que possível, a entrada por meio de seleção ao invés da digitação de campos. | 
-| Não Repúdio | RNF04 | O sistema gerará logs de evento, portanto sempre que um vendedor realizar uma venda será gerado um log armazenando o autor do evento.| 
-| Segurança de Acesso | RNF08| Identificar usuários usando login e autenticá-los por meio de senha.<br>Autorizar usuários, criando os seguintes grupos: (i) Vendedor – acesso às funcionalidades do controle de vendas e CRUD (Criar, Ler, Atualizar, Deletar) de produtos; (ii) Administrador – Todas as funcionalidades do Vendedor e visualização de estatísticas de vendas. | 
+| Facilidade de Operação | RNF01| Prover ao usuário a capacidade de entrar com comandos que permitam operar o sistema de modo mais eficiente. Para tal, as interfaces do sistema devem permitir, sempre que possível, a entrada por meio de seleção ao invés da digitação de campos. | 
+| Não Repúdio | RNF02 | O sistema gerará logs de evento, portanto sempre que um vendedor realizar uma venda será gerado um log armazenando o autor do evento.| 
+| Segurança de Acesso | RNF07 | Identificar usuários usando login e autenticá-los por meio de senha.<br>Autorizar usuários, criando os seguintes grupos: (i) Vendedor – acesso às funcionalidades do controle de vendas e CRUD (Criar, Ler, Atualizar, Deletar) de produtos; (ii) Administrador – Todas as funcionalidades do Vendedor e visualização de estatísticas de vendas. | 
+| Adaptabilidade| RNF06 | O sistema será web e responsivo, ficando disponível em computadores, tablets e smartphones.|
+|Não Repúdio| RNF05 | O sistema possuirá uma tabela contendo o id do produto, o valor, e intervalo temporal deste valor no banco de dados.|
+| Eficiência de Tempo | RNF02, RNF04 | Na implementação do código será feita otimizações se necessário. |
 
 
 #### 2.1.3   Arquitetura de Software
