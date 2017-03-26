@@ -52,18 +52,16 @@ Em relação às aulas, também deseja-se saber: quem são os alunos, histórico
 | RNF04 | O sistema deve registrar o nome do vendedor em cada venda | Must| Não Repúdio| Funcionalidade |
 | RNF05 | O sistema deve apresentar o valor total da venda em no máximo 0,5 segundos | Should | Eficincia de Tempo | Funcionalidade |
 | RNF06 | O sistema deve ser capaz de armazenar o histórico dos preços dos produtos | Must | Não Repúdio| Funcionalidade |
-| RNF07 |O sistema deve ser capaz de operar em múltiplas plataformas (Android, Windows) | Should | Adaptabilidade | Funcionalidade |
+| RNF07 |O sistema deve ser capaz de operar em múltiplas plataformas  | Should | Adaptabilidade | Funcionalidade |
 | RNF08 | O sistema deve controlar o acesso às funcionalidades. Funcionalidades de atendimento a clientes devem ser restritas a vendedores. Funcionalidades de controle de caixa devem ser restritas a administradores.  | Must | Segurança de Acesso | Sistema|
 
 ### 4.3	Regras de Negócio
 
 | ID | Descrição | Prioridade | 
 | --- | --- | --- |
-| RN01 | Uma reserva expira quando passadas mais do que 24h de sua comunicação para o cliente. | Must |
-| RN02 | Clientes em atraso não podem efetuar nem locações nem reservas. | Should |
-| RN03 | O sistema deve permitir que sejam dados descontos em produtos e serviços| Should |
-| RN04 | O sistema deve dar baixa no estoque sempre que um produto for vendido. | Should |
-| RN05 | O sistema deve alimentar o estoque sempre que for registrada uma entrada de produtos.| Should |
-| RN06 | A contratação das aulas de treinamento funcional tem validade de 1 mês. | Must |
-| RN07 | A contratação do pacote de aulas de surf tem validade de 1 mês.| Should |
+| RN01 | O sistema deve permitir que sejam dados descontos em produtos e serviços| Should |
+| RN02 | O sistema deve dar baixa no estoque sempre que um produto for vendido. | Should |
+| RN03 | O sistema deve alimentar o estoque sempre que for registrada uma entrada de produtos.| Should |
+| RN04 | A contratação das aulas de treinamento funcional tem validade de 1 mês. | Must |
+| RN05 | A contratação do pacote de aulas de surf tem validade de 1 mês.| Should |
 
