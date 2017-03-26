@@ -10,7 +10,6 @@ O cliente deseja um sistema que auxilie no controle do fluxo de caixa, tanto par
 | Persona | Descrição |
 | --- | --- | 
 | Aluno | O aluno necessita de um sistema que seja capaz de marcar aulas e informa-lo da situação atual das ondas. |
-descrever os personas de tal forma que descreva as necessidades do usuário pelo sistema.
 | Vendedor | O vendedor necessita de um sistema que o permita realizar vendas e atualizar o estoque.  | 
 | Professor | O professor necessita de um sistema que seja capaz de mostrar pra ele as aulas que ele deve dar. | 
 | Administrador | O administrador necessita de um sistema que o permita ver o fluxo de caixa da escola, cantina e loja.  | 
