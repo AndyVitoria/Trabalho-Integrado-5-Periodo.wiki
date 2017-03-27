@@ -41,11 +41,12 @@ Levando-se em consideração essas características, decidiu-se implementar o si
 
 
 #### 2.1.3   Arquitetura de Software
-A arquitetura de software que iremos utilizar é uma variação da arquitetura MVC(Model, View, Controller) Conhecida como MTV(Model, Template, View) implementada pelo Django. Neste modelo o Django executa a função do controller citada anteriormente no modelo MVC. Inicialmente, três partições principais foram definidas, procurando-se preservar a divisão em subsistemas realizada na fase de análise: ControleEstoque, ControleEscola e ControleFincanceiro. Cada uma dessas partições, por sua vez, está organizada em três camadas, a saber: Camada de Interface com o Usuário (ciu), Camada de Lógica de Negócio (cln) e Camada de Gerência de Dados (cgd). A
+A arquitetura de software que iremos utilizar é uma variação da arquitetura MVC(Model, View, Controller) Conhecida como MTV(Model, Template, View) implementada pelo Django. Neste modelo o Django executa a função do controller citada anteriormente no modelo MVC. Inicialmente, três partições principais foram definidas, procurando-se preservar a divisão em subsistemas realizada na fase de análise: ControleEstoque, ControleEscola e ControleFincanceiro. Cada uma dessas partições, por sua vez, está organizada em três camadas, a saber: Camada de Interface com o Usuário (ciu), Camada de Lógica de Negócio (cln) e Camada de Gerência de Dados (cgd).
 
 No projeto da camada de interface com o usuário temos dois pacotes responsáveis pela leitura das solicitações do usuário e outro com os Templates para exibição do retorno do sistema para o usuário. Na camada de Lógica de negócio teremos o pacote View que irá fazer o processamento das solicitações e na camada de Gerenciamento de dados, o pacote Models fica responsável pela  persistência dos dados. O mesmo modelo foi aplicado para todos os subsistemas. A escolha do modelo foi natural, considerando-se que este é nossa primeira aplicação WEB e que o Django já implementa o modelo MTV nativamente, nossa escolha de arquitetura foi baseada na tecnologia escolhida e na modularidade que ela proporciona tendo em mente a expansão do sistema no futuro.
 
-
+![Alt text](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/blob/master/Imagens/estrutura.png
+ "Arquitetura de Software")
 
 apresentar diagrama UML da arquitetura do sistema. justificar as decisões tomadas.
 
