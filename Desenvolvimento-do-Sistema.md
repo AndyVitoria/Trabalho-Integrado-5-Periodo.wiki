@@ -2,7 +2,7 @@
 ### 1.1  Subsistemas
 inserir diagrama dos subsistemas UML
 ### 1.2  Modelagem de Casos de uso 
-inserir diagramas dos Casos de Uso (UML) e descrever brevemente.
+inserir diagramas dos Casos de Uso (UML) e descrever brevemente.<br>
 Diagrama de Caso de Uso do Subsistema controleProduto:
 ![Alt text](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/blob/master/Imagens/Diagrama%20de%20Caso%20de%20Uso/controleProduto.png?raw=true "Caso de Uso")
 Diagrama de Caso de Uso do Subsistema controEscola:
@@ -52,14 +52,10 @@ apresentar diagrama de classes do domínio
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
-apresentar protótipos de telas e diagramas de classes UML (caso realizado)
-OBS: Essa visão não tem nada a ver com Views de Banco de Dados
+apresentar protótipos de telas e diagramas de classes UML (caso realizado)<br>
+O prototipo pode ser visualizado aqui[aqui](https://drive.google.com/file/d/0B8zQrHUSJzz2RTZ4ZmtycURySG8/view?usp=sharing).
 
-__OBS DE BD2__: neste ponto a codificação não e necessária, somente as ideias de telas devem ser criadas, o princípio aqui é pensar na criação da interface para identificar possíveis informações a serem armazenadas ou descartadas <br>
-
-Sugestão: https://balsamiq.com/products/mockups/<br>
-
-![Alt text](https://github.com/discipbd2/topicos-trabalho/blob/master/balsamiq.png?raw=true "Title")
+![Alt text](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/blob/master/Imagens/tela_inicial.png?raw=true "Tela inicial")
 ##### Projeto da Interação Humana
 apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.
 #### 2.2.3.  Projeto da Persistência de Dados
