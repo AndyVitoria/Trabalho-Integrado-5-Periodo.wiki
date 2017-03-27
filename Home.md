@@ -26,4 +26,4 @@
 2.3 [Banco de Dados](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/2.-Desenvolvimento#23-banco-de-dadosbd)<br>
 2.3.1 [Modelo Físico](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/2.-Desenvolvimento#231-modelo-f%C3%ADsico)<br>
 
-## 6. [Diário de Bordo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Di%C3%A1rio-de-Bordo)
+### 6. [Diário de Bordo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Di%C3%A1rio-de-Bordo)
