@@ -1,5 +1,5 @@
 # Sumário
-## 1. [Gerência de Requisitos](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#ger%C3%AAncia-de-requisitos)<br>
+### 1. [Gerência de Requisitos](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#ger%C3%AAncia-de-requisitos)<br>
 1.1 [Motivação e Propósito do Sistema](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#1motiva%C3%A7%C3%A3o-e-prop%C3%B3sito-do-sistema)<br>
 1.2 [Personas](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#2personas) <br>
 1.3 [Minimundo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#3minimundo)<br>
@@ -7,7 +7,7 @@
 1.4.1 [Requisitos Funcionais (Histórias de Usuário)](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#41requisitos-funcionais-hist%C3%B3rias-de-usu%C3%A1rio)<br>
 1.4.2 [Requisitos Não Funcionais](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#42requisitos-n%C3%A3o-funcionais)<br>
 1.4.3 [Regras de Negócio](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#43regras-de-neg%C3%B3cio)<br>
-## 2. [Desenvolvimento](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema)<br>
+### 2. [Desenvolvimento](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema)<br>
 2.1 [Especificação de Análise de Requisitos](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/2.-Desenvolvimento#1-especifica%C3%A7%C3%A3o-de-an%C3%A1lise-de-requisitos)<br>
 2.1.1 [Modelagem de Casos de uso](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/2.-Desenvolvimento#11-casos-de-uso)<br>
 2.1.2 [Modelagem Estrutural (Modelo Conceitual)](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/2.-Desenvolvimento#12-modelagem-estruturalmodelo-conceitual) <br>
