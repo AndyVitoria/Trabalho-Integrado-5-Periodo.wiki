@@ -1,8 +1,8 @@
 ## Projeto Altus Caldus 
 
 Trabalho desenvolvido durante as disciplinas de:
-* Banco de Dados 2,
-* Engenharia de Software,
+* Banco de Dados 2
+* Engenharia de Software
 * Programação Orientada a Objetos 2
 * Projeto de Sistemas
 
