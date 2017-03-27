@@ -1,5 +1,5 @@
 # Sumário
-## [1.Gerência de Requisitos](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos)<br>
+## [Gerência de Requisitos](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos)<br>
 1. [Motivação e Propósito do Sistema](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#1motiva%C3%A7%C3%A3o-e-prop%C3%B3sito-do-sistema)<br>
 2. [Personas](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#2personas) <br>
 3. [Minimundo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#3minimundo)<br>
@@ -7,7 +7,7 @@
 4.1. [Requisitos Funcionais (Histórias de Usuário)](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#41requisitos-funcionais-hist%C3%B3rias-de-usu%C3%A1rio)<br>
 4.2. [Requisitos Não Funcionais](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#42requisitos-n%C3%A3o-funcionais)<br>
 4.3. [Regras de Negócio](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#43regras-de-neg%C3%B3cio)<br>
-## [2.Desenvolvimento do Sistema](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema)<br>
+## [Desenvolvimento do Sistema](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema)<br>
 1. [Análise de Sistemas](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema#1----an%C3%A1lise-de-sistemas)<br>
 1.1 [Subsistemas](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema#11--subsistemas) X <br>
 1.2 [Modelagem de Casos de uso](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema#12--modelagem-de-casos-de-uso) X <br>
@@ -29,5 +29,4 @@
 3.5 []()<br>
 3.6 []()<br>
 3.7 []()<br>
-## [3.Gerência de Qualidade](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Desenvolvimento-do-Sistema)<br>
-## [4.Diário de Bordo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Di%C3%A1rio-de-Bordo)
+## [Diário de Bordo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Di%C3%A1rio-de-Bordo)
