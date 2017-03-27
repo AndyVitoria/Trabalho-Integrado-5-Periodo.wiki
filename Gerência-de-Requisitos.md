@@ -7,12 +7,9 @@ Essa escola conta com uma cantina e uma loja, que atualmente não possuem um con
 O cliente deseja um sistema que auxilie no controle do fluxo de caixa, tanto para a cantina quanto para a loja; controle de agendamento e pagamento de aulas de surfe assim como as  funcionais  e que ofereça estatísticas de negócio, gerando um melhor entendimento para tomadas de decisão futuras. 
 
 ## 2	Personas
-| Persona | Descrição |
-| --- | --- | 
-| Aluno | O aluno necessita de um sistema que seja capaz de marcar aulas e informa-lo da situação atual das ondas. |
-| Vendedor | O vendedor necessita de um sistema que o permita realizar vendas e atualizar o estoque.  | 
-| Professor | O professor necessita de um sistema que seja capaz de mostrar pra ele as aulas que ele deve dar. | 
-| Administrador | O administrador necessita de um sistema que o permita ver o fluxo de caixa da escola, cantina e loja.  | 
+* João tem 23 anos, estuda muito e queria relaxar nos fins de semana. Daí ele teve  ideia de fazer aulas de surfe. Pesquisou na internet e encontrou o site da escola Moulin e agendou a sua aula ali mesmo. Mas dois dias antes, desistiu porque tinha prova na segunda feira e precisava estudar. Então entrou no site novamente e cancelou sua aula, liberando o horário para outro aluno <br>
+* Kamila tem 16 anos e está naquela fase radical da vida. Então resolveu aprender a surfar. Ela pesquisou na internet sobre escolas de surfe e encontrou a Moulin Surf School. Os pais ficaram um pouco receosos de deixá-la ir, então ela aproveitou as informações da maré que continham no site e mostrou aos pais, tentando convencê-los de que estaria tudo tranquilo. Vendo a insegurança deles, Kamila resolveu ligar para a escola e pegar as informações por telefone, o que deixou os pais mais tranquilos. Assim, ela entrou no site novamente e pôde confirmar a sua aula para o próximo fim de semana, no horário da maré mais baixa.<br>
+* Alberto tem 40 anos, é medico e ama surfar apos o trabalho. O problema é que ele não tem como levar a prancha de surfe para o trabalho. Próximo do local onde ele surfa tem uma escola chamada Moulin, lá eles oferecem um o serviço de guarderia. Alberto resolve contratar esse serviço, com sua vida corrida no trabalho nem percebe que faltam apenas 3 dias pro serviço terminar. Recebe uma notificação por e-mail sobre a validade da guardaria e no dia seguindo renova seu serviço.<br> 
 
 ## 3	Minimundo 
  A Moulin surf school deseja uma sistema de informação para gerenciar a cantina da escola. O sistema deve permitir que o vendedor cadastre, visualize, altere e remova os produtos do banco de dados. Os produtos vendidos são divididos em categorias como: bebidas, lanches e gelados. Sobre os produtos deseja-se saber: preço de custo, preço de venda, fornecedor e categoria. Cada alimento tem seu próprio preço. A escola deseja registrar o fluxo de caixa da cantina. Sobre a venda deseja-se saber: vendedor, produtos, preço total, data e horário. O sistema deve apresentar relatório de venda de produtos com valor, descrição dos produtos, data e nome do vendedor.<br>
