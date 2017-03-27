@@ -53,7 +53,7 @@ apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
 apresentar protótipos de telas e diagramas de classes UML (caso realizado)<br>
-O prototipo pode ser visualizado aqui[aqui](https://drive.google.com/file/d/0B8zQrHUSJzz2RTZ4ZmtycURySG8/view?usp=sharing).
+O protótipo pode ser visualizado [aqui](https://drive.google.com/file/d/0B8zQrHUSJzz2RTZ4ZmtycURySG8/view?usp=sharing).
 
 ![Alt text](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/blob/master/Imagens/tela_inicial.png?raw=true "Tela inicial")
 ##### Projeto da Interação Humana
