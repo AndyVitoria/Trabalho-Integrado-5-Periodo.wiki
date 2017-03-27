@@ -1,3 +1,17 @@
+## Projeto Altus Caldus 
+
+Trabalho desenvolvido durante as disciplinas de:
+* Banco de Dados 2,
+* Engenharia de Software,
+* Programação Orientada a Objetos 2
+* Projeto de Sistemas
+
+Integrantes do Grupo:
+* Ana Rúbia R. Vicente
+* André Barbosa da Vitoria
+* Everson Delmaschio
+* Juliana Yuri Kanezaki de Souza
+
 # Sumário
 ### 1. [Gerência de Requisitos](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#ger%C3%AAncia-de-requisitos)<br>
 1.1 [Motivação e Propósito do Sistema](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Ger%C3%AAncia-de-Requisitos#1motiva%C3%A7%C3%A3o-e-prop%C3%B3sito-do-sistema)<br>
