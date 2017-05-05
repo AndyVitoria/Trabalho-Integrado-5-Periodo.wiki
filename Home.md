@@ -39,4 +39,4 @@ Integrantes do Grupo:
 4. [Testes](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/5.-Ger%C3%AAncia-de-Qualidade#4----testes)<br>
 5. [Cenário de Teste](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/4.-Gest%C3%A3o-de-Projetos#5----retrospectiva)<br>
 6. [Histórico](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/5.-Ger%C3%AAncia-de-Qualidade#6----hist%C3%B3rico)<br>
-### 6. [Diário de Bordo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/Di%C3%A1rio-de-Bordo)
+### 6. [Diário de Bordo](https://github.com/andrebvitoria/Trabalho-Integrado-5-Periodo/wiki/6.-Di%C3%A1rio-de-Bordo)
